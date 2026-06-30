@@ -2,19 +2,7 @@
   <img height="200" src="https://media.giphy.com/media/3o7TKSjRrfIPjeiVyM/giphy.gif" alt="E-Commerce Banner" />
 </div>
 
-###
 
-<div align="center">
-  <a href="https://linkedin.com/in/islamsaaedy" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo" />
-  </a>
-  <a href="mailto:islamsaeed597@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo" />
-  </a>
-  <a href="https://wa.me/201026237058" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=WhatsApp&logo=whatsapp&label=&color=25D366&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="whatsapp logo" />
-  </a>
-</div>
 
 ###
 
